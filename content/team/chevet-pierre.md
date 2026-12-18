@@ -1,6 +1,6 @@
 ---
 name: Pierre CHEVET
-organization: INRIA
+organization: INSA
 position: Research Engineer
 category: engineer
 social:
